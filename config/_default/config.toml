@@ -1,0 +1,20 @@
+# 站点地址（GitHub Pages 用户站）
+baseURL = "https://shawnicsc.github.io/"
+title = "Shawni's Blog"
+
+# 主题：themes/stack（git submodule，锁定 v4.0.4）
+theme = "stack"
+
+# 语言设置
+defaultContentLanguage = "zh-cn"
+locale = "zh-CN"
+hasCJKLanguage = true
+
+enableRobotsTXT = true
+
+[pagination]
+    pagerSize = 10
+
+[taxonomies]
+    category = "categories"
+    tag = "tags"

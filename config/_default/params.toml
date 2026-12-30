@@ -1,0 +1,55 @@
+# 这些目录下的文章会显示在首页和归档页
+mainSections = ["post"]
+# RSS 输出全文
+rssFullContent = true
+# 站点图标 / 头像（相对于 assets/）
+favicon = "img/favicon.png"
+description = "Have a nice day"
+
+# 默认按日期排序；可改为 "lastmod"
+SortBy = "default"
+
+[footer]
+    since = 2023
+    customText = ""
+
+[dateFormat]
+    published = "2006年1月2日"
+    lastUpdated = "2006年1月2日"
+
+[sidebar]
+    emoji = "🐶"
+    subtitle = "Have a nice day"
+    avatar = "img/avatar.jpg"
+
+[article]
+    headingAnchor = true
+    math = false
+    readingTime = true
+    toc = true
+
+    [article.license]
+        enabled = false
+        default = "Licensed under CC BY-NC-SA 4.0"
+
+# 首页右侧栏小部件；文章页显示目录
+[widgets]
+    homepage = [
+        { type = "search" },
+        { type = "archives", params = { limit = 5 } },
+        { type = "categories", params = { limit = 10 } },
+        { type = "tag-cloud", params = { limit = 10 } },
+    ]
+    page = [{ type = "toc" }]
+
+[opengraph.twitter]
+    site = ""
+    card = "summary_large_image"
+
+[colorScheme]
+    toggle = true
+    default = "auto"
+
+# 评论先关闭（原来 Hexo 的评论数据未迁移）
+[comments]
+    enabled = false

@@ -1,0 +1,3 @@
+# 保留旧 Hexo 博客的链接格式：/:year/:month/:day/:slug/
+post = "/:year/:month/:day/:slug/"
+page = "/:slug/"
